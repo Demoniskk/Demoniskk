@@ -39,8 +39,8 @@
 
   "featured": [
     { "repo": "nrk-rss", "description": "RSS feeds for every podcast on NRK Radio, which NRK never published. Rebuilt daily, served as a static site." },
+    { "repo": "onesheet" },
     { "repo": "Igniter", "description": "Repacks a .bin into a .dat for the SX Pro dongle, entirely in your browser. Nothing leaves your machine." },
-    { "repo": "cs2-stats-discord-widget", "description": "Keeps your CS2 Premier and Wingman ranks on your Discord profile, using Leetify and Steam stats." },
     { "repo": "shelter-free-screen-share" }
   ],
 
