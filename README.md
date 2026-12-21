@@ -13,8 +13,8 @@
 
 <p align="center">
 <a href="https://github.com/Demoniskk/nrk-rss"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-nrk-rss-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/repo-nrk-rss-light.svg"><img alt="nrk-rss: RSS feeds for every podcast on NRK Radio, which NRK never published. Rebuilt daily, served as a static site." src="assets/repo-nrk-rss-dark.svg" width="49%"></picture></a>
+<a href="https://github.com/Demoniskk/onesheet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-onesheet-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/repo-onesheet-light.svg"><img alt="onesheet: Jellyfin plugin: clean posters with logo, ratings and your file&#39;s real resolution, HDR and audio" src="assets/repo-onesheet-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/Demoniskk/Igniter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-igniter-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/repo-igniter-light.svg"><img alt="Igniter: Repacks a .bin into a .dat for the SX Pro dongle, entirely in your browser. Nothing leaves your machine." src="assets/repo-igniter-dark.svg" width="49%"></picture></a>
-<a href="https://github.com/Demoniskk/cs2-stats-discord-widget"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-cs2-stats-discord-widget-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/repo-cs2-stats-discord-widget-light.svg"><img alt="cs2-stats-discord-widget: Keeps your CS2 Premier and Wingman ranks on your Discord profile, using Leetify and Steam stats." src="assets/repo-cs2-stats-discord-widget-dark.svg" width="49%"></picture></a>
 <a href="https://github.com/Demoniskk/shelter-free-screen-share"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-shelter-free-screen-share-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/repo-shelter-free-screen-share-light.svg"><img alt="shelter-free-screen-share: Shelter plugin that unlocks all Discord screen share quality presets (resolution/FPS) without Nitro" src="assets/repo-shelter-free-screen-share-dark.svg" width="49%"></picture></a>
 </p>
 
@@ -25,6 +25,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg"><img alt="Contribution activity" src="assets/activity-dark.svg" width="100%"></picture>
 
 <p align="center"><sub>
-Last refreshed Sunday 20 December 2026 at 22:47 Oslo time (CET)<br>
+Last refreshed Monday 21 December 2026 at 02:51 Oslo time (CET)<br>
 Stats and cards are rebuilt every 6 hours by a small Go program running on GitHub Actions · <a href="SETUP.md">How it works</a>
 </sub></p>
